@@ -1,0 +1,191 @@
+$date
+	Sat Jun 20 09:02:52 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_round_robin_arbiter $end
+$var wire 1 ! grant_valid $end
+$var wire 4 " grant [3:0] $end
+$var parameter 32 # WIDTH $end
+$var reg 1 $ clk $end
+$var reg 4 % expected [3:0] $end
+$var reg 1 & found $end
+$var reg 4 ' req [3:0] $end
+$var reg 1 ( rst_n $end
+$var integer 32 ) golden_pointer [31:0] $end
+$var integer 32 * i [31:0] $end
+$var integer 32 + index [31:0] $end
+$scope module dut $end
+$var wire 1 $ clk $end
+$var wire 4 , req [3:0] $end
+$var wire 1 ( rst_n $end
+$var parameter 32 - PTR_WIDTH $end
+$var parameter 32 . WIDTH $end
+$var reg 1 / found $end
+$var reg 4 0 grant [3:0] $end
+$var reg 1 ! grant_valid $end
+$var reg 2 1 next_pointer [1:0] $end
+$var reg 2 2 pointer [1:0] $end
+$var integer 32 3 i [31:0] $end
+$var integer 32 4 index [31:0] $end
+$upscope $end
+$scope task calculate_expected $end
+$upscope $end
+$scope task check $end
+$upscope $end
+$scope task reset_dut $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100 .
+b10 -
+b100 #
+$end
+#0
+$dumpvars
+bx 4
+b100 3
+bx 2
+bx 1
+b0 0
+0/
+b0 ,
+bx +
+bx *
+b0 )
+0(
+b0 '
+x&
+bx %
+0$
+b0 "
+0!
+$end
+#5000
+b11 4
+b100 3
+b0 1
+b0 2
+1$
+#10000
+0$
+#15000
+1(
+1$
+#20000
+0$
+#25000
+b1 1
+1/
+1!
+b1 "
+b1 0
+b11 4
+b100 3
+b1 )
+b0 +
+b100 *
+1&
+b1 %
+b1 '
+b1 ,
+1$
+#30000
+0$
+#35000
+b0 4
+b100 3
+1/
+1!
+b1 "
+b1 0
+b1 2
+1$
+#36000
+b0 +
+b100 *
+1&
+b1 %
+#40000
+0$
+#45000
+1$
+#46000
+b0 +
+b100 *
+1&
+b1 %
+#50000
+0$
+#55000
+1$
+#56000
+b0 +
+b100 *
+1&
+b1 %
+#60000
+0$
+#65000
+1$
+#66000
+b0 4
+b100 3
+0/
+0!
+b0 "
+b0 0
+b0 )
+b0 '
+b0 ,
+0(
+#70000
+0$
+#75000
+b11 4
+b100 3
+b0 1
+b0 2
+1$
+#80000
+0$
+#85000
+1(
+1$
+#90000
+0$
+#95000
+b1 1
+1/
+1!
+b1 "
+b1 0
+b11 4
+b100 3
+b0 +
+b1 )
+b100 *
+1&
+b1 %
+b101 '
+b101 ,
+1$
+#100000
+0$
+#105000
+b11 1
+b0 4
+b100 3
+1/
+1!
+b100 "
+b100 0
+b1 2
+1$
+#106000

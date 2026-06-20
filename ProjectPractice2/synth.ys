@@ -1,0 +1,7 @@
+read_verilog round_robin_arbiter.v
+
+chparam -set WIDTH 16 round_robin_arbiter
+
+prep -top round_robin_arbiter
+
+stat
